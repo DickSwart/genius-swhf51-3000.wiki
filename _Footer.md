@@ -1,1 +1,0 @@
-[SwartNinja](https://swart.ninja)
