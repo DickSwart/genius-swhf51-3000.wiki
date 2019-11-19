@@ -1,3 +1,8 @@
+<p align="center">
+    <img src="https://github.com/DickSwart/genius-swhf51-3000/blob/master/extras/images/genius-swhf51-3000-speaker-system.jpg" alt="Genius SW HF5.1 3000" height="300px">
+<img src="https://github.com/DickSwart/genius-swhf51-3000/blob/master/extras/images/genius-swhf51-3000-remote.jpg" height="300px">
+</p>
+
 ## GENERAL
 | Description                  | Value                                     |
 | :--------------------------- | :---------------------------------------- |
